@@ -1,0 +1,92 @@
+.navbar-brand {
+  font-size: 1.8rem !important;
+  font-weight: 700 !important;
+  background: linear-gradient(135deg, var(--primary-blue) 0%, var(--primary-blue-dark) 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  transition: all 0.3s ease;
+  letter-spacing: 1px;
+}
+
+.navbar-brand:hover {
+  transform: scale(1.05);
+  filter: drop-shadow(0 0 10px rgba(65, 105, 225, 0.4));
+}
+
+/* Responsive brand name */
+@media (max-width: 768px) {
+  .navbar-brand {
+    font-size: 1.4rem !important;
+  }
+}
+/* Authentication Section */
+.auth-section {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-greeting {
+  color: var(--text-dark);
+  font-weight: 600;
+  font-size: 0.9rem;
+}
+
+.login-btn,
+.register-btn,
+.logout-btn {
+  padding: 0.5rem 1rem;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.login-btn {
+  color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+}
+
+.login-btn:hover {
+  background-color: var(--primary-blue) !important;
+  color: white !important;
+}
+
+.register-btn {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  color: white !important;
+}
+
+.register-btn:hover {
+  background-color: var(--primary-blue-dark) !important;
+  border-color: var(--primary-blue-dark) !important;
+}
+
+.logout-btn {
+  color: var(--danger) !important;
+  border-color: var(--danger) !important;
+}
+
+.logout-btn:hover {
+  background-color: var(--danger) !important;
+  color: white !important;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .auth-section {
+    gap: 0.5rem;
+    flex-wrap: wrap;
+  }
+
+  .user-greeting {
+    display: none;
+  }
+
+  .login-btn,
+  .register-btn,
+  .logout-btn {
+    padding: 0.4rem 0.8rem;
+    font-size: 0.85rem;
+  }
+}

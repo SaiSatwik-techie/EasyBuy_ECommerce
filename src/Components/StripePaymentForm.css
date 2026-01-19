@@ -1,0 +1,161 @@
+.stripe-payment-form {
+  margin-top: 20px;
+  width: 100%;
+}
+
+.stripe-payment-form form {
+  width: 100%;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  width: 100%;
+}
+
+.form-group label {
+  display: block;
+  font-weight: 600;
+  color: #1a1a1a;
+  margin-bottom: 12px;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.card-element-container {
+  padding: 14px 16px;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  background: white;
+  margin-bottom: 12px;
+  transition: all 0.3s ease;
+  min-height: 50px;
+  display: flex;
+  align-items: center;
+}
+
+.card-element-container:focus-within {
+  border-color: var(--primary-blue);
+  box-shadow: 0 0 0 3px rgba(65, 105, 225, 0.1);
+}
+
+/* Stripe CardElement styles */
+.card-element-container > div {
+  width: 100%;
+}
+
+.card-error {
+  color: #fa755a;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 10px 12px;
+  background: #ffe5e5;
+  border-radius: 6px;
+  border-left: 3px solid #fa755a;
+}
+
+.card-success {
+  color: #27ae60;
+  font-size: 0.9rem;
+  margin-top: 8px;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 10px 12px;
+  background: #e8f5e9;
+  border-radius: 6px;
+  border-left: 3px solid #27ae60;
+  font-weight: 600;
+}
+
+.stripe-submit-btn {
+  width: 100%;
+  padding: 14px 20px;
+  background: linear-gradient(135deg, var(--primary-blue) 0%, #3050d6 100%);
+  color: white;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  min-height: 50px;
+}
+
+.stripe-submit-btn:hover:not(:disabled) {
+  background: linear-gradient(135deg, #3050d6 0%, #2540c6 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 10px 25px rgba(65, 105, 225, 0.3);
+}
+
+.stripe-submit-btn:active:not(:disabled) {
+  transform: translateY(0);
+}
+
+.stripe-submit-btn:disabled {
+  background: linear-gradient(135deg, #ccc 0%, #999 100%);
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.spinner {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border: 3px solid rgba(255, 255, 255, 0.3);
+  border-top-color: white;
+  border-radius: 50%;
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .card-element-container {
+    padding: 12px 14px;
+    min-height: 45px;
+  }
+
+  .stripe-submit-btn {
+    padding: 12px 16px;
+    font-size: 0.95rem;
+    min-height: 45px;
+  }
+}
+
+@media (max-width: 480px) {
+  .form-group label {
+    font-size: 0.9rem;
+  }
+
+  .card-element-container {
+    padding: 11px 12px;
+    border-radius: 6px;
+  }
+
+  .stripe-submit-btn {
+    padding: 10px 12px;
+    font-size: 0.9rem;
+    min-height: 44px;
+    gap: 8px;
+  }
+
+  .spinner {
+    width: 14px;
+    height: 14px;
+  }
+}

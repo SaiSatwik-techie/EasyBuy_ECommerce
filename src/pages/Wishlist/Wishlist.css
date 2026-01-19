@@ -1,0 +1,161 @@
+/* Step 1: Main container styling */
+.wishlist-container {
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Step 2: Header section styling */
+.wishlist-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+  border-bottom: 2px solid #f8f9fa;
+  padding-bottom: 20px;
+}
+
+.wishlist-header h1 {
+  margin: 0;
+  color: #333;
+  font-size: 2.5rem;
+}
+
+/* Step 3: Actions section (item count and clear button) */
+.wishlist-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.item-count {
+  font-weight: bold;
+  color: #666;
+  font-size: 1.1rem;
+}
+
+/* Step 4: Grid layout for wishlist items */
+/* Using CSS Grid for responsive layout */
+.wishlist-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Step 5: Individual item column (for Bootstrap compatibility) */
+.wishlist-item-col {
+  display: flex;
+}
+
+/* Step 6: Card styling */
+.wishlist-card {
+  width: 100%;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.wishlist-card:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+/* Step 7: Image styling */
+.wishlist-item-image {
+  height: 200px;
+  object-fit: cover;
+  width: 100%;
+}
+
+/* Step 8: Card body styling */
+.wishlist-card-body {
+  padding: 15px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Step 9: Title styling */
+.wishlist-item-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #333;
+  line-height: 1.4;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+
+/* Step 10: Price styling */
+.wishlist-item-price {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #28a745;
+  margin-bottom: 15px;
+}
+
+/* Step 11: Remove button styling */
+.remove-from-wishlist-btn {
+  margin-top: auto;
+  width: 100%;
+  border-color: #dc3545;
+  color: #dc3545;
+}
+
+.remove-from-wishlist-btn:hover {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
+
+/* Step 12: Empty wishlist state styling */
+.empty-wishlist {
+  text-align: center;
+  padding: 60px 20px;
+  color: #666;
+}
+
+.empty-wishlist h3 {
+  font-size: 1.8rem;
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.empty-wishlist p {
+  font-size: 1.1rem;
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+/* Step 13: Responsive design for mobile */
+@media (max-width: 768px) {
+  .wishlist-header {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .wishlist-grid {
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 15px;
+  }
+
+  .wishlist-header h1 {
+    font-size: 2rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .wishlist-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .wishlist-container {
+    padding: 15px;
+  }
+}

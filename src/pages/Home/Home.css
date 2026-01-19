@@ -1,0 +1,316 @@
+/* Home Page Styling */
+
+.home-container {
+  padding: 2rem 0;
+}
+
+/* ==================== SEARCH RESULTS INFO ==================== */
+
+.search-results-info {
+  max-width: 1200px;
+  margin: 1rem auto;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #ecf0f6 0%, #e8eef6 100%);
+  border-left: 4px solid var(--primary-blue);
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+}
+
+.search-results-info p {
+  margin: 0;
+  color: #333;
+  font-weight: 600;
+  font-size: 1rem;
+}
+
+.clear-search-btn {
+  padding: 8px 16px;
+  background: white;
+  color: var(--primary-blue);
+  border: 2px solid var(--primary-blue);
+  border-radius: 6px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  white-space: nowrap;
+}
+
+.clear-search-btn:hover {
+  background: var(--primary-blue);
+  color: white;
+}
+
+/* ==================== NO PRODUCTS ==================== */
+
+.no-products {
+  text-align: center;
+  padding: 4rem 2rem;
+  background: white;
+  border-radius: 12px;
+  margin: 2rem;
+  color: var(--text-light);
+}
+
+.no-products p {
+  font-size: 1.2rem;
+  margin: 0;
+}
+
+/* Categories Section */
+.categories-section {
+  margin-bottom: 4rem;
+  padding: 2rem 1rem;
+}
+
+.categories-section h1,
+.products-section h1 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin-bottom: 2rem;
+  color: var(--text-dark);
+  padding: 1rem 0;
+  border-bottom: 3px solid var(--primary-blue);
+  display: inline-block;
+}
+
+.categories-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+  gap: 1.5rem;
+  padding: 1rem;
+}
+
+/* Products Section */
+.products-section {
+  margin-bottom: 4rem;
+  padding: 2rem 1rem;
+}
+
+.products-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  padding: 1rem;
+}
+
+/* Loading State */
+.loading-message {
+  text-align: center;
+  padding: 3rem 1rem;
+  color: var(--text-light);
+  font-size: 1.1rem;
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.6;
+  }
+}
+
+/* Load More Trigger */
+.load-more-trigger {
+  animation: fadeIn 0.3s ease-in;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive Design */
+@media (max-width: 1024px) {
+  .categories-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .products-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 768px) {
+  .categories-section h1,
+  .products-section h1 {
+    font-size: 1.5rem;
+  }
+
+  .categories-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 1rem;
+  }
+
+  .products-grid {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .categories-section,
+  .products-section {
+    padding: 1rem 0.5rem;
+  }
+
+  .categories-grid {
+    grid-template-columns: 1fr;
+    gap: 1rem;
+  }
+}
+/* ============================================
+   ANIMATIONS & TRANSITIONS
+   ============================================ */
+
+/* Entrance Animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+/* Section Animations */
+.home-container > section {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+.categories-section {
+  animation-delay: 0.1s;
+}
+
+.products-section {
+  animation-delay: 0.2s;
+}
+
+/* Grid Item Animations */
+.categories-grid .category-card-wrapper {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+.categories-grid .category-card-wrapper:nth-child(1) { animation-delay: 0.1s; }
+.categories-grid .category-card-wrapper:nth-child(2) { animation-delay: 0.15s; }
+.categories-grid .category-card-wrapper:nth-child(3) { animation-delay: 0.2s; }
+.categories-grid .category-card-wrapper:nth-child(4) { animation-delay: 0.25s; }
+.categories-grid .category-card-wrapper:nth-child(5) { animation-delay: 0.3s; }
+
+.products-grid a {
+  animation: fadeInUp 0.5s ease-out both;
+}
+
+/* Stagger animation for products */
+.products-grid a:nth-child(1) { animation-delay: 0.05s; }
+.products-grid a:nth-child(2) { animation-delay: 0.1s; }
+.products-grid a:nth-child(3) { animation-delay: 0.15s; }
+.products-grid a:nth-child(4) { animation-delay: 0.2s; }
+.products-grid a:nth-child(5) { animation-delay: 0.25s; }
+.products-grid a:nth-child(6) { animation-delay: 0.3s; }
+.products-grid a:nth-child(7) { animation-delay: 0.35s; }
+.products-grid a:nth-child(8) { animation-delay: 0.4s; }
+.products-grid a:nth-child(9) { animation-delay: 0.45s; }
+.products-grid a:nth-child(10) { animation-delay: 0.5s; }
+.products-grid a:nth-child(11) { animation-delay: 0.55s; }
+.products-grid a:nth-child(12) { animation-delay: 0.6s; }
+
+/* Heading Animations */
+.categories-section h1,
+.products-section h1 {
+  animation: slideInLeft 0.6s ease-out;
+}
+
+/* Loading Message Animation */
+.loading-message {
+  animation: pulse 1.5s ease-in-out infinite;
+}
+
+/* Scroll Reveal Animation */
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+.load-more-trigger {
+  animation: scaleIn 0.4s ease-out;
+}
+
+/* Smooth Scroll Behavior */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Enhanced Focus States */
+a:focus-visible {
+  outline: 2px solid var(--primary-blue);
+  outline-offset: 2px;
+  border-radius: 4px;
+}
+
+/* Hover State for Product Links */
+.products-grid a:hover {
+  text-decoration: none;
+}
+
+/* Smooth Transitions */
+* {
+  transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+button,
+a,
+input {
+  transition: all 0.3s ease;
+}

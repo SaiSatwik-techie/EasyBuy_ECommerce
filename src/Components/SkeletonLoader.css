@@ -1,0 +1,81 @@
+/* Skeleton Loader Styles */
+
+.skeleton {
+  background: linear-gradient(
+    90deg,
+    var(--secondary-gray) 0%,
+    var(--secondary-gray-light) 50%,
+    var(--secondary-gray) 100%
+  );
+  background-size: 200% 100%;
+  animation: loading 1.5s infinite;
+}
+
+@keyframes loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* Product Skeleton */
+.skeleton-product-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 1rem;
+  background-color: white;
+  border-radius: 8px;
+  border: 1px solid var(--secondary-gray);
+}
+
+.skeleton-image {
+  width: 100%;
+  height: 200px;
+  border-radius: 6px;
+}
+
+.skeleton-body {
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+
+.skeleton-title {
+  height: 1rem;
+  width: 80%;
+  border-radius: 4px;
+}
+
+.skeleton-text {
+  height: 0.75rem;
+  width: 100%;
+  border-radius: 4px;
+}
+
+.skeleton-text.short {
+  width: 60%;
+}
+
+.skeleton-button {
+  height: 2.5rem;
+  width: 100%;
+  border-radius: 6px;
+  margin-top: 0.5rem;
+}
+
+/* Category Skeleton */
+.skeleton-category-card {
+  width: 250px;
+  height: 200px;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.skeleton-category-card .skeleton-image {
+  width: 100%;
+  height: 100%;
+  border-radius: 8px;
+}

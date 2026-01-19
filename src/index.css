@@ -1,0 +1,233 @@
+/* ============================================
+   COLOR THEME - Design System
+   ============================================ */
+
+:root {
+  /* Primary Colors */
+  --primary-blue: #4169E1;        /* Royal Blue */
+  --primary-blue-dark: #315AC1;   /* Darker Royal Blue */
+  --primary-blue-light: #6A8FE8;  /* Lighter Royal Blue */
+
+  /* Accent Colors */
+  --accent-orange: #FF8C42;       /* Warm Orange */
+  --accent-orange-dark: #E67E2B;  /* Darker Orange */
+  --accent-orange-light: #FFB380; /* Lighter Orange */
+
+  /* Background Colors */
+  --bg-white: #FFFFFF;            /* Pure White */
+  --bg-soft-white: #F8F9FA;       /* Soft White / Off-white */
+  --bg-light-gray: #F0F2F5;       /* Very Light Gray */
+
+  /* Text Colors */
+  --text-dark: #2C3E50;           /* Charcoal Gray */
+  --text-light: #6C757D;          /* Light Gray */
+  --text-muted: #95A5A6;          /* Muted Gray */
+
+  /* Secondary UI Elements */
+  --secondary-gray: #E8EAED;      /* Cool Gray for dividers */
+  --secondary-gray-dark: #D1D5DB; /* Darker Cool Gray */
+  --secondary-gray-light: #F3F4F6;/* Light Cool Gray */
+
+  /* Status Colors */
+  --success: #27AE60;             /* Green */
+  --warning: #F39C12;             /* Yellow/Orange */
+  --danger: #E74C3C;              /* Red */
+  --info: #3498DB;                /* Light Blue */
+}
+
+/* ============================================
+   GLOBAL STYLES
+   ============================================ */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+  background-color: var(--bg-soft-white);
+  color: var(--text-dark);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+
+/* ============================================
+   TYPOGRAPHY
+   ============================================ */
+
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-dark);
+  font-weight: 700;
+  margin-bottom: 1rem;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+h5 { font-size: 1.1rem; }
+h6 { font-size: 1rem; }
+
+p {
+  color: var(--text-light);
+  margin-bottom: 1rem;
+}
+
+a {
+  color: var(--primary-blue);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+a:hover {
+  color: var(--primary-blue-dark);
+}
+
+/* ============================================
+   BUTTONS (Bootstrap Override)
+   ============================================ */
+
+.btn-primary {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+  transition: all 0.3s ease;
+}
+
+.btn-primary:hover {
+  background-color: var(--primary-blue-dark) !important;
+  border-color: var(--primary-blue-dark) !important;
+  box-shadow: 0 4px 12px rgba(65, 105, 225, 0.3);
+}
+
+.btn-outline-primary {
+  color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+}
+
+.btn-outline-primary:hover {
+  background-color: var(--primary-blue) !important;
+  border-color: var(--primary-blue) !important;
+}
+
+/* Accent Button */
+.btn-accent {
+  background-color: var(--accent-orange) !important;
+  border-color: var(--accent-orange) !important;
+  color: white !important;
+  transition: all 0.3s ease;
+}
+
+.btn-accent:hover {
+  background-color: var(--accent-orange-dark) !important;
+  border-color: var(--accent-orange-dark) !important;
+  box-shadow: 0 4px 12px rgba(255, 140, 66, 0.3);
+}
+
+/* ============================================
+   FORMS
+   ============================================ */
+
+.form-control {
+  border-color: var(--secondary-gray) !important;
+  color: var(--text-dark) !important;
+  transition: all 0.3s ease;
+}
+
+.form-control:focus {
+  border-color: var(--primary-blue) !important;
+  box-shadow: 0 0 0 0.2rem rgba(65, 105, 225, 0.25) !important;
+  color: var(--text-dark) !important;
+}
+
+.form-label {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* ============================================
+   NAVBAR (Bootstrap Override)
+   ============================================ */
+
+.navbar {
+  background-color: var(--bg-white) !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+  border-bottom: 1px solid var(--secondary-gray);
+}
+
+.nav-link {
+  color: var(--text-dark) !important;
+  font-weight: 500;
+  transition: color 0.3s ease;
+  margin: 0 0.5rem;
+}
+
+.nav-link:hover {
+  color: var(--primary-blue) !important;
+}
+
+/* ============================================
+   CARDS
+   ============================================ */
+
+.card {
+  border: 1px solid var(--secondary-gray) !important;
+  background-color: var(--bg-white) !important;
+  transition: all 0.3s ease;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+  transform: translateY(-2px);
+}
+
+.card-header {
+  background-color: var(--bg-light-gray) !important;
+  border-bottom: 1px solid var(--secondary-gray) !important;
+}
+
+/* ============================================
+   UTILITY CLASSES
+   ============================================ */
+
+.text-primary { color: var(--primary-blue) !important; }
+.text-accent { color: var(--accent-orange) !important; }
+.text-muted-custom { color: var(--text-muted) !important; }
+
+.bg-primary { background-color: var(--primary-blue) !important; }
+.bg-accent { background-color: var(--accent-orange) !important; }
+.bg-soft { background-color: var(--bg-light-gray) !important; }
+
+.border-primary { border-color: var(--primary-blue) !important; }
+.border-accent { border-color: var(--accent-orange) !important; }
+.border-secondary { border-color: var(--secondary-gray) !important; }
+
+/* ============================================
+   SCROLLBAR STYLING
+   ============================================ */
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--bg-light-gray);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--secondary-gray-dark);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--primary-blue);
+}
